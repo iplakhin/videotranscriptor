@@ -1,0 +1,10 @@
+.venv1/*
+
+.idea/*
+
+*.env
+*.txt
+*.wav
+*.avi
+*.mp4
+*.mp3
